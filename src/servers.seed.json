@@ -1,0 +1,13 @@
+[
+  {
+    "name": "UZ (Uzbekistan) - speedtest.uz",
+    "url": "https://speedtest.uz/",
+    "region": "apac",
+    "country": "UZ",
+    "lat": 41.3,
+    "lon": 69.3,
+    "dlURL": "backend/garbage.php",
+    "ulURL": "backend/empty.php",
+    "pingURL": "backend/empty.php"
+  }
+]
