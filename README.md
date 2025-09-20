@@ -1,5 +1,8 @@
 # @yabasha/speed-x
 
+[![CI](https://github.com/yabasha/speed-x/actions/workflows/ci.yml/badge.svg)](https://github.com/yabasha/speed-x/actions/workflows/ci.yml)
+[![npm version](https://img.shields.io/npm/v/%40yabasha%2Fspeed-x.svg)](https://www.npmjs.com/package/@yabasha/speed-x)
+
 A fast, pure-Node internet speed test CLI for macOS using public LibreSpeed servers.
 
 - Auto-selects 1–3 servers per region (Americas, Europe, APAC) by geo proximity
@@ -61,6 +64,8 @@ npm i
 npm run build
 node dist/cli.cjs --help
 ```
+
+See CONTRIBUTING.md for detailed contribution guidelines.
 
 ## License
 
